@@ -1,0 +1,235 @@
+{
+  "Navigation": {
+    "brand": "INOC",
+    "links": [
+      {
+        "title": "Nilai",
+        "url": "#features"
+      },
+      {
+        "title": "Tentang",
+        "url": "#about"
+      },
+      {
+        "title": "Layanan",
+        "url": "#services"
+      },
+      {
+        "title": "Identitas",
+        "url": "#portfolio"
+      },
+      {
+        "title": "SWOT",
+        "url": "#testimonials"
+      },
+      {
+        "title": "Struktur",
+        "url": "#team"
+      },
+      {
+        "title": "Kontak",
+        "url": "#contact"
+      }
+    ]
+  },
+  "Header": {
+    "logo": "img/identity/logo-inoc.jpg",
+    "title": "INOC",
+    "paragraph": "Belajar Berpikir Inovatif bersama PT Inovasi Edukasi Cerdas melalui EduNusantara, platform pembelajaran digital yang fleksibel, interaktif, dan berkualitas untuk siswa, mahasiswa, hingga profesional.",
+    "buttonText": "Lihat Profil",
+    "buttonLink": "#about"
+  },
+  "Features": {
+    "title": "Nilai Perusahaan",
+    "paragraph": "Lima nilai utama yang menjadi fondasi INOC dalam mengembangkan teknologi pendidikan dan layanan pembelajaran digital.",
+    "items": [
+      {
+        "icon": "fa fa-lightbulb-o",
+        "title": "Inovasi",
+        "text": "Mendorong kreativitas dan pembaruan berkelanjutan dalam setiap solusi pembelajaran yang kami hadirkan."
+      },
+      {
+        "icon": "fa fa-shield",
+        "title": "Integritas",
+        "text": "Menjalankan bisnis secara jujur, transparan, dan bertanggung jawab kepada mitra serta pengguna."
+      },
+      {
+        "icon": "fa fa-users",
+        "title": "Kolaborasi",
+        "text": "Membangun sinergi antara tim internal, institusi, komunitas, dan mitra strategis."
+      },
+      {
+        "icon": "fa fa-globe",
+        "title": "Inklusivitas",
+        "text": "Membuka akses pembelajaran digital yang merata bagi berbagai lapisan masyarakat Indonesia."
+      },
+      {
+        "icon": "fa fa-check-circle",
+        "title": "Kualitas",
+        "text": "Menjaga standar tinggi pada produk, konten, dan pengalaman belajar yang diberikan kepada pengguna."
+      }
+    ]
+  },
+  "About": {
+    "title": "Tentang INOC",
+    "image": "img/identity/brand-card-inoc.jpg",
+    "paragraph": "PT Inovasi Edukasi Cerdas (INOC) adalah perusahaan teknologi pendidikan yang berfokus pada pengembangan dan pengelolaan platform pembelajaran digital. Melalui brand INOC dan platform utama EduNusantara, perusahaan menghadirkan akses belajar yang fleksibel, efisien, dan relevan bagi individu maupun institusi. Aktivitas usaha INOC mencakup portal web dan platform digital, penunjang pendidikan, layanan teknologi informasi, aktivitas profesional, dan sertifikasi personal.",
+    "visionTitle": "Visi",
+    "vision": "Menjadi perusahaan teknologi pendidikan terdepan di Indonesia yang menghadirkan solusi pembelajaran digital inovatif, inklusif, dan berkualitas guna mewujudkan sumber daya manusia yang cerdas, berdaya saing, dan siap menghadapi tantangan global.",
+    "missionTitle": "Misi Kami",
+    "Why": [
+      "Mengembangkan platform e-learning yang inovatif, interaktif, dan mudah diakses.",
+      "Menyediakan konten pembelajaran berkualitas tinggi yang relevan dengan kebutuhan industri.",
+      "Menjalin kemitraan strategis dengan institusi pendidikan, perusahaan, dan pemerintah."
+    ],
+    "Why2": [
+      "Memanfaatkan teknologi terkini untuk meningkatkan efektivitas proses belajar daring.",
+      "Mendukung pemerataan pendidikan hingga ke wilayah yang sulit dijangkau."
+    ]
+  },
+  "Services": {
+    "title": "Produk dan Layanan",
+    "paragraph": "EduNusantara merupakan platform e-learning utama INOC yang dirancang untuk menghadirkan pengalaman belajar digital yang efektif, fleksibel, dan terukur.",
+    "items": [
+      {
+        "icon": "fa fa-desktop",
+        "name": "Kelas Interaktif",
+        "text": "Pembelajaran berbasis video dan diskusi real-time yang membantu peserta berinteraksi langsung dalam proses belajar."
+      },
+      {
+        "icon": "fa fa-play-circle",
+        "name": "Video Pembelajaran",
+        "text": "Konten visual berkualitas yang dapat diakses kapan saja untuk mendukung proses belajar mandiri dan berkelanjutan."
+      },
+      {
+        "icon": "fa fa-check-square-o",
+        "name": "Kuis Evaluasi",
+        "text": "Sistem penilaian otomatis yang membantu mengukur pemahaman peserta secara cepat dan lebih terstruktur."
+      },
+      {
+        "icon": "fa fa-certificate",
+        "name": "Sertifikat Digital",
+        "text": "Sertifikat resmi yang dapat diverifikasi secara daring sebagai bukti penyelesaian materi dan peningkatan kompetensi."
+      }
+    ]
+  },
+  "Gallery": {
+    "title": "Identitas Visual",
+    "paragraph": "Elemen identitas perusahaan INOC yang digunakan pada berbagai perangkat komunikasi dan representasi brand.",
+    "items": [
+      {
+        "title": "Logo INOC",
+        "largeImage": "img/identity/logo-inoc.jpg",
+        "smallImage": "img/identity/logo-inoc.jpg"
+      },
+      {
+        "title": "Stempel Perusahaan",
+        "largeImage": "img/identity/stamp-inoc.png",
+        "smallImage": "img/identity/stamp-inoc.png"
+      },
+      {
+        "title": "Kartu Nama Brand",
+        "largeImage": "img/identity/brand-card-inoc.jpg",
+        "smallImage": "img/identity/brand-card-inoc.jpg"
+      },
+      {
+        "title": "Kartu Nama Operasional",
+        "largeImage": "img/identity/business-card-inoc.png",
+        "smallImage": "img/identity/business-card-inoc.png"
+      },
+      {
+        "title": "Perangkat Surat Resmi",
+        "largeImage": "img/identity/letterhead-inoc.png",
+        "smallImage": "img/identity/letterhead-inoc.png"
+      },
+      {
+        "title": "Perangkat Amplop",
+        "largeImage": "img/identity/envelope-inoc.png",
+        "smallImage": "img/identity/envelope-inoc.png"
+      },
+      {
+        "title": "Struktur Organisasi Visual",
+        "largeImage": "img/identity/struktur-organisasi-inoc.png",
+        "smallImage": "img/identity/struktur-organisasi-inoc.png"
+      }
+    ]
+  },
+  "Testimonials": {
+    "title": "Analisis SWOT",
+    "paragraph": "Ringkasan posisi strategis INOC berdasarkan dokumen perusahaan sebagai bahan pengembangan dan penguatan bisnis.",
+    "items": [
+      {
+        "name": "Strength",
+        "text": "Platform belajar dapat diakses secara online, fleksibel, dan didukung fitur kelas interaktif, video pembelajaran, serta evaluasi digital."
+      },
+      {
+        "name": "Weakness",
+        "text": "INOC masih membutuhkan penguatan skala layanan, infrastruktur server, serta sistem keamanan data untuk pertumbuhan jangka panjang."
+      },
+      {
+        "name": "Opportunity",
+        "text": "Kenaikan adopsi pembelajaran digital membuka peluang kolaborasi dengan sekolah, kampus, perusahaan, dan lembaga pelatihan."
+      },
+      {
+        "name": "Threat",
+        "text": "Persaingan edtech, perubahan tren teknologi, dan risiko gangguan sistem mendorong INOC untuk terus berinovasi secara konsisten."
+      }
+    ]
+  },
+  "Team": {
+    "title": "Struktur Organisasi",
+    "paragraph": "Tim inti yang mengarahkan strategi perusahaan sekaligus pengembangan EduNusantara sebagai platform utama INOC.",
+    "items": [
+      {
+        "img": "img/identity/logo-inoc.jpg",
+        "name": "Khaerul Anwar",
+        "job": "Komisaris"
+      },
+      {
+        "img": "img/identity/logo-inoc.jpg",
+        "name": "Rafi Putra Fauzi",
+        "job": "CEO"
+      },
+      {
+        "img": "img/identity/logo-inoc.jpg",
+        "name": "Muhammad Zalqi Yanto",
+        "job": "CTO"
+      },
+      {
+        "img": "img/identity/logo-inoc.jpg",
+        "name": "Muhammad Rezza Abdulrafie",
+        "job": "Kepala Akademik"
+      },
+      {
+        "img": "img/identity/logo-inoc.jpg",
+        "name": "Jefri Ferdiansah",
+        "job": "Marketing"
+      }
+    ]
+  },
+  "Contact": {
+    "title": "Hubungi INOC",
+    "paragraph": "Kami terbuka untuk kolaborasi dengan institusi pendidikan, perusahaan, komunitas, dan mitra strategis yang ingin bertumbuh bersama melalui teknologi pendidikan.",
+    "address": "Jl. Amphoreus Cifera No. 9, Kel. Jatijajar, Kec. Tapos, Depok, Indonesia 16466",
+    "phone": "+62 867 2808 2025",
+    "email": "grow@inovec.id",
+    "website": "www.inovec.id",
+    "socials": [
+      {
+        "icon": "fa fa-globe",
+        "url": "https://www.inovec.id",
+        "label": "Website"
+      },
+      {
+        "icon": "fa fa-envelope-o",
+        "url": "mailto:grow@inovec.id",
+        "label": "Email"
+      },
+      {
+        "icon": "fa fa-phone",
+        "url": "tel:+6286728082025",
+        "label": "Telepon"
+      }
+    ]
+  }
+}
