@@ -32,111 +32,116 @@ export const Contact = (props) => {
 
   return (
     <div>
-      <div id="contact">
+      <section id="contact" className="section-block">
         <div className="container">
-          <div className="col-md-8">
-            <div className="row">
-              <div className="section-title">
-                <h2>{props.data ? props.data.title : "Hubungi Kami"}</h2>
-                <p>{props.data ? props.data.paragraph : "loading..."}</p>
+          <div className="panel panel-default contact-shell">
+            <div className="panel-body">
+              <div className="row">
+                <div className="col-md-8">
+                  <div className="section-title section-title-left">
+                    <h2>{props.data ? props.data.title : "Hubungi Kami"}</h2>
+                    <p>{props.data ? props.data.paragraph : "loading..."}</p>
+                  </div>
+                  <form name="sentMessage" validate onSubmit={handleSubmit}>
+                    <div className="row">
+                      <div className="col-md-6">
+                        <div className="form-group">
+                          <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            className="form-control"
+                            placeholder="Nama"
+                            required
+                            value={name}
+                            onChange={handleChange}
+                          />
+                          <p className="help-block text-danger"></p>
+                        </div>
+                      </div>
+                      <div className="col-md-6">
+                        <div className="form-group">
+                          <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            className="form-control"
+                            placeholder="Email"
+                            required
+                            value={email}
+                            onChange={handleChange}
+                          />
+                          <p className="help-block text-danger"></p>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="form-group">
+                      <textarea
+                        name="message"
+                        id="message"
+                        className="form-control"
+                        rows="4"
+                        placeholder="Pesan"
+                        required
+                        value={message}
+                        onChange={handleChange}
+                      ></textarea>
+                      <p className="help-block text-danger"></p>
+                    </div>
+                    <div id="success"></div>
+                    <button type="submit" className="btn btn-primary btn-lg brand-btn">
+                      Kirim Pesan
+                    </button>
+                  </form>
+                </div>
+                <div className="col-md-4">
+                  <div className="panel panel-default contact-info-panel">
+                    <div className="panel-body">
+                      <div className="contact-item">
+                        <h3>Informasi Kontak</h3>
+                        <p>
+                          <span>
+                            <i className="fa fa-map-marker"></i> Alamat
+                          </span>
+                          {props.data ? props.data.address : "loading"}
+                        </p>
+                      </div>
+                      <div className="contact-item">
+                        <p>
+                          <span>
+                            <i className="fa fa-phone"></i> Telepon
+                          </span>{" "}
+                          {props.data ? props.data.phone : "loading"}
+                        </p>
+                      </div>
+                      <div className="contact-item">
+                        <p>
+                          <span>
+                            <i className="fa fa-envelope-o"></i> Email
+                          </span>{" "}
+                          {props.data ? props.data.email : "loading"}
+                        </p>
+                      </div>
+                      <div className="contact-item">
+                        <p>
+                          <span>
+                            <i className="fa fa-globe"></i> Website
+                          </span>{" "}
+                          {props.data ? props.data.website : "loading"}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
-              <form name="sentMessage" validate onSubmit={handleSubmit}>
-                <div className="row">
-                  <div className="col-md-6">
-                    <div className="form-group">
-                      <input
-                        type="text"
-                        id="name"
-                        name="name"
-                        className="form-control"
-                        placeholder="Nama"
-                        required
-                        value={name}
-                        onChange={handleChange}
-                      />
-                      <p className="help-block text-danger"></p>
-                    </div>
-                  </div>
-                  <div className="col-md-6">
-                    <div className="form-group">
-                      <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        className="form-control"
-                        placeholder="Email"
-                        required
-                        value={email}
-                        onChange={handleChange}
-                      />
-                      <p className="help-block text-danger"></p>
-                    </div>
-                  </div>
-                </div>
-                <div className="form-group">
-                  <textarea
-                    name="message"
-                    id="message"
-                    className="form-control"
-                    rows="4"
-                    placeholder="Pesan"
-                    required
-                    value={message}
-                    onChange={handleChange}
-                  ></textarea>
-                  <p className="help-block text-danger"></p>
-                </div>
-                <div id="success"></div>
-                <button type="submit" className="btn btn-custom btn-lg">
-                  Kirim Pesan
-                </button>
-              </form>
-            </div>
-          </div>
-          <div className="col-md-3 col-md-offset-1 contact-info">
-            <div className="contact-item">
-              <h3>Informasi Kontak</h3>
-              <p>
-                <span>
-                  <i className="fa fa-map-marker"></i> Alamat
-                </span>
-                {props.data ? props.data.address : "loading"}
-              </p>
-            </div>
-            <div className="contact-item">
-              <p>
-                <span>
-                  <i className="fa fa-phone"></i> Telepon
-                </span>{" "}
-                {props.data ? props.data.phone : "loading"}
-              </p>
-            </div>
-            <div className="contact-item">
-              <p>
-                <span>
-                  <i className="fa fa-envelope-o"></i> Email
-                </span>{" "}
-                {props.data ? props.data.email : "loading"}
-              </p>
-            </div>
-            <div className="contact-item">
-              <p>
-                <span>
-                  <i className="fa fa-globe"></i> Website
-                </span>{" "}
-                {props.data ? props.data.website : "loading"}
-              </p>
-            </div>
-          </div>
-          <div className="col-md-12">
-            <div className="row">
-              <div className="social">
-                <ul>
+              <div className="social text-center">
+                <ul className="list-inline">
                   {props.data
                     ? props.data.socials.map((item) => (
                         <li key={item.label}>
                           <a
                             href={item.url}
+                            className="social-link"
                             aria-label={item.label}
                             target={item.url.startsWith("http") ? "_blank" : undefined}
                             rel={
@@ -155,7 +160,7 @@ export const Contact = (props) => {
             </div>
           </div>
         </div>
-      </div>
+      </section>
       <div id="footer">
         <div className="container text-center">
           <p>&copy; 2026 PT Inovasi Edukasi Cerdas (INOC). All rights reserved.</p>
